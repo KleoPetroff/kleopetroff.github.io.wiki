@@ -6,3 +6,7 @@ After one month of hard working and full commitment, the result is more than sat
 and 
 
 ![Desktop Page Insight](http://i.imgur.com/yYEBT7e.png)
+
+* * *
+
+In the next few days I will write a detailed post about the whole journey from the hard start of the project, to the pleasant finish, so stay tuned! 
